@@ -1,6 +1,6 @@
 # Setting up Nessus Expert via AWS EC2 to discover vulnerabilities on Redhat instances 
 
-## Step 1 Download the necessary file
+## Step 1: Download the necessary file
 - Go to this website:https://www.tenable.com/downloads/nessus?loginAttempted=true
 - Register, and it should bring you to the download page, which should look like this:
 ![NEssus ](https://github.com/Jec-Ooro/AWSCloudJourney/assets/32017967/4f82fc49-5ce9-424d-8698-dad773f3f737)
