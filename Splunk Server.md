@@ -2,7 +2,7 @@
 
 ## Step 1 Downloading the necessary files
 
-- Go to this website to register for Splunk to download the files you will need:https://www.splunk.com/en_us/download/splunk-cloud.html
+- Go to this website to register for Splunk and download the files you will need:https://www.splunk.com/en_us/download/splunk-cloud.html
   it should look like this:
   ![register ](https://github.com/Jec-Ooro/AWSCloudJourney/assets/32017967/3b1c947c-9413-4834-b3ae-1019d8b5b4dd)
 
