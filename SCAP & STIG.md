@@ -8,7 +8,7 @@
 It helps automate and streamline known vulnerability analysis, security configuration verification, and report generation.
 
 
-### Step 1 Needed files 
+### Step 1: Needed files 
 
 -  go to this website: https://public.cyber.mil/stigs/scap/
 -  You are going to download a couple of files. The first file you will need to get is the SCAP tool for
