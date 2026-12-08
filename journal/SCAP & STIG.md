@@ -10,7 +10,7 @@ It helps automate and streamline known vulnerability analysis, security configur
 
 ### Step 1: Needed files 
 
--  go to this website: https://public.cyber.mil/stigs/scap/
+-  Go to this website: https://public.cyber.mil/stigs/scap/
 -  You are going to download a couple of files. The first file you will need to get is the SCAP tool for
   Windows. The current version is SCC 5.8 Windows. It should look like this:
  ![Screenshot 2023-12-17 095016](https://github.com/Jec-Ooro/AWSCloudJourney/assets/32017967/a55dc606-f948-4d21-8690-b929984ba21d)
